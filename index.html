@@ -1,0 +1,73 @@
+<!doctype html>
+<option>Transporte</option>
+<option>Casa</option>
+<option>Servicios</option>
+<option>Salud</option>
+<option>Ocio</option>
+<option>Otros</option>
+</select>
+<button id="export-csv" class="btn">Exportar CSV</button>
+</div>
+</div>
+
+
+<div class="table-wrap">
+<table id="history-table">
+<thead>
+<tr>
+<th>Fecha</th>
+<th>Tipo</th>
+<th>Categoría</th>
+<th>Nota</th>
+<th>Monto</th>
+<th>Acción</th>
+</tr>
+</thead>
+<tbody></tbody>
+</table>
+</div>
+</section>
+
+
+<!-- Resumen mensual y gráfico -->
+<section class="card">
+<h3>Resumen mensual</h3>
+<div class="row">
+<div class="col">
+<div class="stat">
+<small>Total ingresos</small>
+<strong id="month-income">$0.00</strong>
+</div>
+<div class="stat">
+<small>Total gastos</small>
+<strong id="month-expense">$0.00</strong>
+</div>
+<div class="stat">
+<small>Balance</small>
+<strong id="month-balance">$0.00</strong>
+</div>
+<div class="stat">
+<small>Gasto más alto</small>
+<strong id="top-category">—</strong>
+</div>
+</div>
+<div class="col chart-col">
+<canvas id="categoryChart" width="400" height="250"></canvas>
+</div>
+</div>
+</section>
+
+
+</main>
+
+
+<footer class="footer">
+<small>© GastoApp — Control de gastos</small>
+</footer>
+</div>
+
+
+<!-- Enlaces a JS -->
+<script src="js/app.js" defer></script>
+</body>
+</html>
